@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VaultMail</title>
+
+<meta name="description"
+content="VaultMail - Secure Temporary Email Platform">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="app">
+
+<header class="topbar">
+
+<div class="logo">
+📨 VaultMail
+</div>
+
+<div class="header-actions">
+
+<select id="languageSelect">
+<option value="ko">🇰🇷 한국어</option>
+<option value="en">🇺🇸 English</option>
+<option value="ja">🇯🇵 日本語</option>
+<option value="zh">🇨🇳 中文</option>
+<option value="de">🇩🇪 Deutsch</option>
+<option value="fr">🇫🇷 Français</option>
+<option value="es">🇪🇸 Español</option>
+<option value="pt">🇵🇹 Português</option>
+<option value="ru">🇷🇺 Русский</option>
+<option value="ar">🇸🇦 العربية</option>
+</select>
+
+<div class="status">
+<span class="status-dot"></span>
+<span id="statusText">Ready</span>
+</div>
+
+</div>
+
+</header>
+
+<section class="hero-card">
+
+<h1>VaultMail</h1>
+
+<p>
+Secure Temporary Email Platform
+</p>
+
+<div class="email-box">
+
+<input
+id="emailAddress"
+readonly
+placeholder="Generate temporary email">
+
+<button id="copyEmailBtn">
+Copy
+</button>
+
+</div>
+
+<div class="action-row">
+
+<button id="generateBtn">
+Generate Email
+</button>
+
+<button id="refreshBtn">
+Refresh
+</button>
+
+</div>
+
+</section>
+
+<section class="stats-grid">
+
+<div class="stat-card">
+<div class="stat-title">
+Domain
+</div>
+
+<div
+id="domainLabel"
+class="stat-value">
+-
+</div>
+</div>
+
+<div class="stat-card">
+<div class="stat-title">
+Inbox
+</div>
+
+<div
+id="mailCount"
+class="stat-value">
+0
+</div>
+</div>
+
+<div class="stat-card">
+<div class="stat-title">
+Messages
+</div>
+
+<div
+id="messageCounter"
+class="stat-value">
+0
+</div>
+</div>
+
+<div class="stat-card">
+<div class="stat-title">
+Statistics
+</div>
+
+<div
+id="statEmails"
+class="stat-value">
+0
+</div>
+</div>
+
+</section>
+
+<section class="otp-section">
+
+<div class="section-header">
+<h2>OTP Center</h2>
+</div>
+
+<div class="otp-card">
+
+<div class="otp-title">
+Latest OTP
+</div>
+
+<div
+id="otpCode"
+class="otp-code">
+------
+</div>
+
+<button id="copyOtpBtn">
+Copy OTP
+</button>
+
+</div>
+
+<div class="otp-history">
+
+<h3>
+OTP History
+</h3>
+
+<ul id="otpHistory">
+</ul>
+
+</div>
+
+</section>
+
+<section class="search-section">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search emails...">
+
+</section>
+
+<section class="dashboard">
+
+<div class="mail-panel">
+
+<div class="panel-header">
+
+<h2>
+Inbox
+</h2>
+
+</div>
+
+<div
+id="mailList"
+class="mail-list">
+
+<div class="empty-state">
+No emails yet
+</div>
+
+</div>
+
+</div>
+
+<div class="viewer-panel">
+
+<div class="panel-header">
+
+<h2>
+Email Viewer
+</h2>
+
+</div>
+
+<div
+id="mailContent"
+class="mail-content">
+
+Select an email
+
+</div>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<div class="feature-card">
+🔔 Notifications
+</div>
+
+<div class="feature-card">
+🔎 Search
+</div>
+
+<div class="feature-card">
+📱 Mobile Ready
+</div>
+
+<div class="feature-card">
+🌍 Multi Language
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-text">
+
+VaultMail
+
+<span>
+Powered by Mail.tm
+</span>
+
+</div>
+
+</footer>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
